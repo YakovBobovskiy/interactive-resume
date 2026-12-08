@@ -18,11 +18,11 @@ function link(label, target, classes) {
 }
 
 function render(person) {
-  document.title = person.name + " – резюме";
+  document.title = person.name + " - резюме";
   get("name").textContent = person.name;
   get("summary").textContent = person.summary;
   get("university").textContent = person.university;
-  get("program").textContent = [person.program, person.year].filter(Boolean).join(" · ");
+  get("program").textContent = [person.program, person.year].filter(Boolean).join(", ");
 
   if (person.photo) {
     const portrait = node("img");
