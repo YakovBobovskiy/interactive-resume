@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Интерактивное резюме и учебные проекты.">
+  <title>Интерактивное резюме</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="profile.js"></script>
+  <script defer src="resume.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Перейти к резюме</a>
+  <header>
+    <div class="wrap top">
+      <a class="brand" href="#main">Резюме</a>
+      <nav aria-label="Разделы резюме">
+        <a href="#skills">Навыки</a><a href="#education">Образование</a>
+        <a href="#projects">Проекты</a><a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="name">
+      <div>
+        <h1 id="name"></h1>
+        <p class="summary" id="summary"></p>
+        <div class="actions">
+          <a class="button" href="#projects">Смотреть проекты</a>
+          <a class="button secondary" href="#contacts">Контакты</a>
+        </div>
+      </div>
+      <div class="portrait" id="portrait"></div>
+    </section>
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <h2 id="skills-title">Навыки</h2>
+      <div class="skill-groups" id="skill-groups"></div>
+    </section>
+    <section class="section" id="education" aria-labelledby="education-title">
+      <h2 id="education-title">Образование</h2>
+      <div class="school"><h3 id="university"></h3><p id="program"></p></div>
+    </section>
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Проекты</h2>
+      <div id="project-list"></div>
+    </section>
+    <section class="section contact" id="contacts" aria-labelledby="contacts-title">
+      <h2 id="contacts-title">Контакты</h2>
+      <div class="contact-list" id="contact-list"></div>
+    </section>
+  </main>
+  <footer class="wrap"><a href="#main">К началу страницы</a></footer>
+</body>
+</html>
